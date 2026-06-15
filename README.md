@@ -1,4 +1,4 @@
-# Payroll Generator
+# Payroll Automation System
 
 Single-file Excel payroll workbook with per-outlet per-month sheets.
 
